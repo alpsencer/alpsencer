@@ -4,32 +4,37 @@
 [![Twitter Badge](https://img.shields.io/badge/Twitter-Profile-informational?style=flat&logo=twitter&logoColor=white&color=1CA2F1)](https://twitter.com/alpsencerozturk)
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8)](https://www.linkedin.com/in/yavuzalpsencerozturk)
 ## Hi there 👋
-I am,
-- 3rd year **Computer Science** student at **Bilkent University** 👨‍💻
-- Software Engineer Intern at TÜBİTAK BİLGEM (The Scientific and Technological Research Council of Turkey) 🤖
-- [Bilkent AI Society](ais.bilkent.edu.tr), Founding President
+I am a 4th year **Computer Science** student at **Bilkent University**, currently working as a **Candidate Researcher Intern** at <a href='https://bilgem.tubitak.gov.tr/en/'>TÜBİTAK BİLGEM</a> (The Scientific and Technological Research Council of Turkey).
 
+- Founding President of the <a href='https://ais.bilkent.edu.tr'>Bilkent AI Society</a>
+- NVIDIA and Notion Community Leader at Bilkent University
+- Research Intern on multimodal NLP at Utrecht University, Netherlands, under the supervision of Dr. Ece Takmaz and Prof. Albert Gatt
+  
 **Chat With My CV:** https://chat.alpsencer.com 
 
 **Personal Website:** https://alpsencer.com
 
+<span class="bold-text" style="color:goldenrod">[Blog](https://www.alpsencer.com/blog)</span> |
+<span class="bold-text" style="color:goldenrod">[Projects](https://www.alpsencer.com/projects)</span> |
+<span class="bold-text" style="color:goldenrod">[Code](https://www.alpsencer.com/code)</span> |
+<span class="bold-text" style="color:goldenrod">[Chat](https://chat.alpsencer.com)</span> |
+<span class="bold-text" style="color:goldenrod">[Contact](https://www.alpsencer.com/#contact)</span>
+
 ### Currently working on:
-- Natural language processing
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Multimodal NLP
 - Generative AI
 
 ### My interests:
-  #### Technical:
-- Artificial Intelligence, DL
-- Linguistic and Natural Language processing
-- Computer Vision
-
-  #### Non-technical:
+- Alignment (Artificial Intelligence)
+- Philosophy (Mind, Metaphysics, Epistemology)
+- Linguistic
 - Personal Knowledge Management Systems
-- Science Fiction
-- Philosophy
-- Robotics
+- Self Hosted Server Linux Projects (+60 services running on Docker on my own VPS (16 Gb RAM, 8vCPU) including my own website, [my digital clone](https://chat.alpsencer.com) etc.)
+- [Running (Strava)](https://www.strava.com/athletes/113356664)
 
-How to reach me:
+**How to reach me:**
 [![Twitter Badge](https://img.shields.io/badge/Twitter-Profile-informational?style=flat&logo=twitter&logoColor=white&color=1CA2F1)](https://twitter.com/alpsencerozturk)
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8)](https://www.linkedin.com/in/yavuzalpsencerozturk)
 
